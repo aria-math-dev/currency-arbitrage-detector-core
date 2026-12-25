@@ -5,4 +5,4 @@ def multiply(rates, fee):
     return total
 
 print(multiply([0.8699, 1.2799, 1 / 1.1001], 0))
-print(multiply([0.8699, 1.2799, 1 / 1.1001], 0.001))
+print(multiply([0.8699, 1.2799, 1 / 1.1001], 0.005))
