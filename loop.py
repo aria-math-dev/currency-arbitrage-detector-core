@@ -9,4 +9,8 @@ print(multiply([0.8699, 1.2799, 1 / 1.1001], 0.004))
 
 for step in range(0, 11):
     fee = step / 1000
-    print(fee, multiply([0.8699, 1.2799, 1 / 1.1001], fee))
+    result = multiply([0.8699, 1.2799, 1 / 1.1001], fee)
+    if result > 1:
+        print(fee, result, "earns")
+    else:
+        print(fee, result, "loses")
