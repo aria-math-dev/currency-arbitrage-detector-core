@@ -6,3 +6,7 @@ def multiply(rates, fee):
 
 print(multiply([0.8699, 1.2799, 1 / 1.1001], 0))
 print(multiply([0.8699, 1.2799, 1 / 1.1001], 0.004))
+
+for step in range(0, 11):
+    fee = step / 1000
+    print(fee, multiply([0.8699, 1.2799, 1 / 1.1001], fee))
